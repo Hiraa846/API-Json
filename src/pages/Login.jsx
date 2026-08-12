@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
-import { loginUser, getProfile } from "../redux/slices/AuthSlice";
+import { loginUser, getProfile } from "../redux/slices/authSlice";
 
 function Login() {
   const [username, setUsername] = useState("");
